@@ -23,6 +23,6 @@
         "vue": "^2.5.17"
     },
     "dependencies": {
-        "react-native-autoheight-webview": "^1.4.1"
+        "react-native-autoheight-webview": "^1.6.5"
     }
 }
